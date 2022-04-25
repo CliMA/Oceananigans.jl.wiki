@@ -37,7 +37,7 @@ julia> 🦦 + 🐱 == ❤️
 true
 ```
 
-But we have to admit there are some downsides to Unicode, such as figuring out how to type Unicode characters on key that have letters, but not otters, or finding fonts that don't display `⍰` for half the characters in what might've been a beautifully-written script.
+But we have to admit there are some downsides to Unicode, such as figuring out how to type Unicode characters on keys that have letters, but not otters, or finding fonts that don't display `⍰` for half the characters in what might've been a beautifully-written script.
 
 If you're totally new to programming, we recommend editing text with [VSCode](https://code.visualstudio.com/) and using the [VSCode extension for Julia](https://code.visualstudio.com/docs/languages/julia).
 
