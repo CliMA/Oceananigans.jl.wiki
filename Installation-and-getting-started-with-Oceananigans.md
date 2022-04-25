@@ -1,5 +1,3 @@
-# Installation and getting started with Oceananigans.jl
-
 Sure, Oceananigans is "easy to use", but is it "easy to install"?
 In the majority of cases, installing Oceananigans "just" requires [installing Julia](https://julialang.org/downloads/), starting Julia, and typing
 
