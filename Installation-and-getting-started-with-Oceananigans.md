@@ -17,7 +17,7 @@ The rest of us --- users who are new to Julia, users with non-standard hardware,
 
 Most users are able to [install Julia by downloading a pre-built binary](https://julialang.org/downloads/).
 If a pre-built binary is not available for your system (for example, if you're on a [POWER9](https://en.wikipedia.org/wiki/POWER9) system), you may need to [build Julia from source](https://github.com/JuliaLang/julia#building-julia).
-But don't worry --- building Julia from source is often as painless as downloading a pre-built binary.
+Don't worry: building from source requires only a few extra steps in most cases (cloning the repository, finding the git tag you'd like to build, and typing `make`). [Julialang's github](https://github.com/JuliaLang/julia#building-julia) has the info you need.
 
 ## Programming in Julia
 
