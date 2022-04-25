@@ -27,7 +27,7 @@ But the internet abounds with resources and tutorials on learning Julia, so we a
 
 ## Editing and reading unicode text in `.jl` files
 
-The Oceananigans API makes heavy use of Unicode. While it's hard to argue that it's not wonderful to be able to write
+The Oceananigans API makes heavy use of Unicode. Obviously, it's wonderful that
 
 ```julia
 julia> 🦦, 🐱, ❤️  = 1, 2, 3
@@ -37,7 +37,7 @@ julia> 🦦 + 🐱 == ❤️
 true
 ```
 
-there are some downsides, such as figuring out how to type Unicode characters on keyboards that are apparently lacking Otter emojis, or finding fonts that don't display `⍰` for half the characters in what might've been a beautifully-written script.
+but we have to admit there are some downsides to Unicode, such as figuring out how to type Unicode characters on keyboards that are apparently lacking Otter emojis, or finding fonts that don't display `⍰` for half the characters in what might've been a beautifully-written script.
 
 If you're totally new to programming, we recommend editing text with [VSCode](https://code.visualstudio.com/) and using the [VSCode extension for Julia](https://code.visualstudio.com/docs/languages/julia).
 
