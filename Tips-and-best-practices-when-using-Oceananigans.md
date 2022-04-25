@@ -1,1 +1,0 @@
-# Tips and best practices when using Oceananigans
