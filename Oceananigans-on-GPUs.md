@@ -1,11 +1,11 @@
 # GP-what?
 
 One of Oceananigans' greatest powers is its ability to run on graphical processing units (GPUs).
-It's not uncommon to obtain speedups between 100x and 400x on
+It's not uncommon to obtain speed-ups between 100x and 400x on
 a research-grade NVidia GPU such as a Titan V, V100, or A100 over a single CPU.
-These kind of speedups are most likely for "large-ish" problems with more than 1,000,000 grid
+These kind of speed-ups are most likely for "large-ish" problems with more than 1,000,000 grid
 points, or resolutions of roughly 128x128x64 and greater.
-We also often see greater speed ups as the "complexity" of the model tendency calculations increases ---
+We also often see greater speed-ups as the "complexity" of the model tendency calculations increases ---
 which occurs when using higher-order advection schemes, nonlinear equations of state, immersed boundaries,
 and many turbulence closures at the same time.
 For many pricing models on clusters or Google Cloud, this means that GPU simulations
