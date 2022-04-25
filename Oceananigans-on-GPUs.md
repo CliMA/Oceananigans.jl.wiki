@@ -29,8 +29,8 @@ For more details about using Oceananigans on GPUs, see [the documentation](https
 ## Fast GPUs and slow GPUs
 
 At the moment only Nvidia GPUs are supported (but we hope that AMD GPUs will be supported in the future).
-Generally speaking, the GPUs shipped with most laptops (for example) do not outperform the CPU for Oceananigans calculations.
-Speedups are thus usually obtained only with "research-grade" Nvidia GPUs like the [K80](https://www.nvidia.com/en-gb/data-center/tesla-k80/), [P100](https://www.nvidia.com/en-us/data-center/tesla-p100/), [Titan V](https://www.nvidia.com/en-us/titan/titan-v/), [V100](https://www.nvidia.com/en-us/data-center/v100/), or the [A100](https://www.nvidia.com/en-us/data-center/a100/) (for the fortunate souls with access to an A100).
+Generally speaking, the GPUs shipped with most laptops (for example) do not outperform their associated CPUs for Oceananigans calculations.
+Speedups are usually obtained only with "research-grade" Nvidia GPUs like the [K80](https://www.nvidia.com/en-gb/data-center/tesla-k80/), [P100](https://www.nvidia.com/en-us/data-center/tesla-p100/), [Titan V](https://www.nvidia.com/en-us/titan/titan-v/), [V100](https://www.nvidia.com/en-us/data-center/v100/), or the [A100](https://www.nvidia.com/en-us/data-center/a100/) (for the fortunate souls with access to an A100).
 In addition, some users have reported decent performance for high-end gaming-oriented GPUs from the GeForce or Quadro line of Nvidia gaming GPUs, especially when running single-precision models.
 
 _**Note:** if your experience differs from the guidelines above, or if you have more detailed information about the performance of Oceananigans on certain Nvidia GPUs, don't hesitate to update this wiki or let us know in the Discussions!_
