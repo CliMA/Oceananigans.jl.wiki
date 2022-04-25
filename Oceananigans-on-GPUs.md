@@ -39,7 +39,7 @@ _**Note:** if your experience differs from the guidelines above, or if you have 
 
 Users in the academic community have a few options for obtaining access to Nvidia GPUs:
 
-* Drop $10k and buy an A100 for yourself;
+* Drop $10k and buy an A100 for yourself.
 * Check whether high-performance computing resources available in your region include GPU capability. For example, if you're based in the United States, you can look into [XSEDE](https://www.xsede.org/) resources to obtain access to GPUs.
 * Purchase GPU time through [Google Cloud](https://cloud.google.com/pricing?utm_source=google&utm_medium=cpc&utm_campaign=na-US-all-en-dr-skws-all-all-trial-p-dr-1011347&utm_content=text-ad-none-any-DEV_c-CRE_532163015943-ADGP_Desk%20%7C%20SKWS%20-%20PHR%20%7C%20Txt%20~%20Cloud_Price-KWID_43700064911462718-aud-388092988201%3Akwd-320240120316&utm_term=KW_cloud%20price-ST_cloud%20price&gclid=Cj0KCQjw6pOTBhCTARIsAHF23fJ0OOSFcfkjcSpOkFCfzS7h0WbAQKZWFu5j5OjouNWs5-Tw8-VRWYMaAm8CEALw_wcB&gclsrc=aw.ds) or [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
 * See the [Julia on Google Colab: Free GPU-Accelerated Shareable Notebooks](https://discourse.julialang.org/t/julia-on-google-colab-free-gpu-accelerated-shareable-notebooks/15319)
