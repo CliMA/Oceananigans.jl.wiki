@@ -1,70 +1,48 @@
-# Using GPUs
+# GP-what?
 
 One of Oceananigans' greatest powers is its ability to run on graphical processing units (GPUs).
-It's not uncommon to obtain speedups between 100x and 400x over a single CPU on
-a research-grade NVidia GPU such as a Titan V, V100, or A100.
+It's not uncommon to obtain speedups between 100x and 400x on
+a research-grade NVidia GPU such as a Titan V, V100, or A100 over a single CPU.
+This kind of speed ups are most likely for "large-ish" problems with more than 1,000,000 grid
+points, or resolutions of roughly 128x128x64 and greater.
+We also often see greater speed ups as the "complexity" of the model tendency calculations increases ---
+which occurs when using higher-order advection schemes, nonlinear equations of state, immersed boundaries,
+and many turbulence closures at the same time.
 For many pricing models on clusters or Google Cloud, this means that GPU simulations
 are much cheaper than CPU simulations, and that makes everyone happy.
 
-For more details see
+See the [performance benchmarks](https://clima.github.io/OceananigansDocumentation/stable/appendix/benchmarks/)
+for more information.
 
-* [Building Oceananigans grids with `GPU()`](https://clima.github.io/OceananigansDocumentation/stable/model_setup/grids/);
-* [Performance benchmarks].
+## Using GPUs
 
-!!! tip "Running on GPUs"
-    If you are having issues with running Oceananigans on a GPU or setting things up,
-    please [open an issue](https://github.com/CLiMA/Oceananigans.jl/issues/new)
-    and we'll do our best to help out!
+The biggest obstacle to using a GPU is finding one and installing CUDA.
+Once that's done, all that's left is to build our grid on the GPU; for example:
 
-## When to use a GPU
+```julia
+using Oceananigans
+grid = RectilinearGrid(GPU(), size=(128, 128, 64), x=(0, 1), y=(0, 1), z=(0, 1))
+```
 
-GPUs are very useful for running large simulations. If your simulation uses over
-1,000,000 grid points, you will probably benefit significantly from running your
-simulation on a GPU.
+For more details about using Oceananigans on GPUs, see [the documentation](https://clima.github.io/OceananigansDocumentation/stable/model_setup/grids/);
 
-GPU simulations tend to be memory-limited. That is, you'll probably fill the GPU's
-memory long before the model becomes unbearably slow. High-end GPUs such as the
-Nvidia Tesla V100 only come with up to 32 GB of memory. On a GPU with 16 GB of memory,
-you can run a simulation (with 2 tracers) with up to ~50 million grid points.
+## "Good" GPUs
 
-## Getting access to GPUs
+At the moment only Nvidia GPUs are supported.
+Generally speaking, the GPUs shipped with most laptops (for example) do not outperform the CPU for Oceananigans calculations.
+Speedups are thus usually obtained only with "research-grade" Nvidia GPUs like the [K80](https://www.nvidia.com/en-gb/data-center/tesla-k80/), [P100](https://www.nvidia.com/en-us/data-center/tesla-p100/), [Titan V](https://www.nvidia.com/en-us/titan/titan-v/), [V100](https://www.nvidia.com/en-us/data-center/v100/), or the [A100](https://www.nvidia.com/en-us/data-center/a100/) (for the fortunate souls with access to an A100).
+In addition, some users have reported decent performance for high-end gaming-oriented GPUs from the GeForce or Quadro line of Nvidia gaming GPUs, especially when running single-precision models.
 
-If you don't have a GPU there are a few resources you can try to acquire a GPU from.
+_**Note:** if your experience differs from the guidelines above, or if you have more detailed information about the performance of Oceananigans on certain Nvidia GPUs, don't hesitate to update this wiki or let us know in the Discussions!_
 
-In general, to get good performance you'll want a GPU with good 64-bit floating point
-performance although Oceananigans can be used with 32-bit floats. Most recent gaming GPUs
-should work but might have poor 64-bit float performance.
+## Accessing GPUs
 
-If you have access to any supercomputer clusters, check to see if they have any GPUs.
-See also this Stack Overflow post:
-[Where can I get access to GPU cluster for educational purpose?](https://scicomp.stackexchange.com/questions/8508/where-can-i-get-access-to-gpu-cluster-for-educational-purpose)
+Users in the academic community have a few options for obtaining access to Nvidia GPUs:
 
-Cloud computing providers such as Google Cloud and Amazon EC2 allow you to rent GPUs per
-hour. Sometimes they offer free trials or credits that can be used towards GPUs although
-they seem to be getting less common.
-
-See the [Julia on Google Colab: Free GPU-Accelerated Shareable Notebooks](https://discourse.julialang.org/t/julia-on-google-colab-free-gpu-accelerated-shareable-notebooks/15319)
+* Drop $10k and buy an A100 for yourself;
+* Check whether high-performance computing resources available in your region include GPU capability. For example, if you're based in the United States, you can look into [XSEDE](https://www.xsede.org/) resources to obtain access to GPUs.
+* Purchase GPU time through [Google Cloud](https://cloud.google.com/pricing?utm_source=google&utm_medium=cpc&utm_campaign=na-US-all-en-dr-skws-all-all-trial-p-dr-1011347&utm_content=text-ad-none-any-DEV_c-CRE_532163015943-ADGP_Desk%20%7C%20SKWS%20-%20PHR%20%7C%20Txt%20~%20Cloud_Price-KWID_43700064911462718-aud-388092988201%3Akwd-320240120316&utm_term=KW_cloud%20price-ST_cloud%20price&gclid=Cj0KCQjw6pOTBhCTARIsAHF23fJ0OOSFcfkjcSpOkFCfzS7h0WbAQKZWFu5j5OjouNWs5-Tw8-VRWYMaAm8CEALw_wcB&gclsrc=aw.ds) or [Amazon EC2](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+* See the [Julia on Google Colab: Free GPU-Accelerated Shareable Notebooks](https://discourse.julialang.org/t/julia-on-google-colab-free-gpu-accelerated-shareable-notebooks/15319)
 post on the Julia Discourse.
-
-[Code Ocean](https://codeocean.com/) also has
-[GPU support](https://help.codeocean.com/en/articles/1053107-gpu-support) and allows you
-to spin up capsules with pretty decent Tesla K80 GPUs for free (for now) if you want to
-play around with them. They may not be powerful enough for huge simulations though. You'll
-want to use their "Ubuntu Linux with GPU support (18.04.3)" with the ability to compile
-CUDA code. Then you'll have to install Julia manually.
-
-## I have a GPU. Now what?
-
-Make sure you have an Nvidia GPU that is CUDA compatible:
-[https://developer.nvidia.com/cuda-gpus](https://developer.nvidia.com/cuda-gpus). Most
-recent GPUs should be but older GPUs and many laptop GPUs may not be.
-
-Then download and install the CUDA Toolkit:
-[https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
-
-Once the CUDA Toolkit is installed, you might have to build Oceananigans again
-```
-julia>]
-(v1.6) pkg> build Oceananigans
-```
-The [ocean wind mixing and convection](@ref gpu_example) example is a good one to test out on the GPU.
+* [Code Ocean](https://codeocean.com/)'s
+[GPU support](https://help.codeocean.com/en/articles/1053107-gpu-support) provides access to Tesla K80 GPUs.
