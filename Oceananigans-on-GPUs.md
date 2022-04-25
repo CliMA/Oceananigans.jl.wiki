@@ -24,7 +24,7 @@ using Oceananigans
 grid = RectilinearGrid(GPU(), size=(128, 128, 64), x=(0, 1), y=(0, 1), z=(0, 1))
 ```
 
-For more details about using Oceananigans on GPUs, see [the documentation](https://clima.github.io/OceananigansDocumentation/stable/model_setup/grids/);
+For more details about using Oceananigans on GPUs, see [the documentation](https://clima.github.io/OceananigansDocumentation/stable/model_setup/grids/).
 
 ## "Good" GPUs
 
