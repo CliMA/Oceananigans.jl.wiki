@@ -22,10 +22,11 @@ But don't worry --- building Julia from source is often as painless as downloadi
 ## Programming in Julia
 
 All users of Oceananigans benefit from basic Julia programming knowledge.
-The internet abounds with resources and tutorials for getting started with Julia --- we recommend starting [here](https://julialang.org/learning/getting-started/)!
+If you're new to programming in Julia, we recommend starting [here](https://julialang.org/learning/getting-started/).
+But the internet abounds with resources and tutorials on learning Julia, so we also recommend exercising a search engine to get up to speed.
 
 ## Editing text files
 
 If you're totally new to programming, we recommend editing text with [VSCode](https://code.visualstudio.com/) and using the [VSCode extension for Julia](https://code.visualstudio.com/docs/languages/julia).
 
-There's also [unicode and Julia syntax support for `vim`](https://github.com/JuliaEditorSupport/julia-vim).
+If you're an experienced programmer and want to use familiar text editing tools to write Julia+Oceananigans scripts, you may need to do some research to adapt to the demands of reading and editing Unicode, which is used heavily in the Oceananigans API. For example, there's [unicode and Julia syntax support for `vim`](https://github.com/JuliaEditorSupport/julia-vim).
