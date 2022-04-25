@@ -25,7 +25,7 @@ All users of Oceananigans benefit from basic Julia programming knowledge.
 If you're new to programming in Julia, we recommend starting [here](https://julialang.org/learning/getting-started/).
 But the internet abounds with resources and tutorials on learning Julia, so we also recommend exercising a search engine to get up to speed.
 
-## Editing text files
+## Editing and reading unicode text in `.jl` files
 
 If you're totally new to programming, we recommend editing text with [VSCode](https://code.visualstudio.com/) and using the [VSCode extension for Julia](https://code.visualstudio.com/docs/languages/julia).
 
