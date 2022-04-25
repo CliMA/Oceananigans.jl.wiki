@@ -27,7 +27,7 @@ But the internet abounds with resources and tutorials on learning Julia, so we a
 
 ## Editing and reading unicode text in `.jl` files
 
-The Oceananigans API makes heavy use of Unicode. Obviously, it's wonderful that [Julia supports Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/) and recognizes
+The Oceananigans API makes heavy use of Unicode. Obviously, it's wonderful that [Julia supports Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/) and recognizes that
 
 ```julia
 julia> 🦦, 🐱, ❤️  = 1, 2, 3
