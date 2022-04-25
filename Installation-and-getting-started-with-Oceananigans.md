@@ -21,7 +21,7 @@ But don't worry --- building Julia from source is often as painless as downloadi
 
 ## Programming in Julia
 
-Once you install Julia you will likely benefit from learning some of the basic aspects of programming in Julia before using Oceananigans.
+All users of Oceananigans benefit from basic Julia programming knowledge.
 The internet abounds with resources and tutorials for getting started with Julia --- we recommend starting [here](https://julialang.org/learning/getting-started/)!
 
 ## Editing text files
