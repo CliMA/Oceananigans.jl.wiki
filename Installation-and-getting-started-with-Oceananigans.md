@@ -23,8 +23,7 @@ Don't worry: building from source requires only a few extra steps in most cases 
 ## Programming in Julia
 
 Using Oceananigans means writing Julia scripts, so all users of Oceananigans benefit from basic Julia programming knowledge.
-If you're new to programming in Julia, we recommend starting [here](https://julialang.org/learning/getting-started/), and
-checking out this [list of tutorials](https://julialang.org/learning/tutorials/).
+If you're new to programming in Julia, we recommend starting [here](https://julialang.org/learning/getting-started/), and then checking out [this list of tutorials](https://julialang.org/learning/tutorials/).
 
 ## Editing and reading unicode text in `.jl` files
 
