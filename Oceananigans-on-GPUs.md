@@ -12,7 +12,7 @@ For many pricing models on clusters or Google Cloud, this means that GPU simulat
 are much cheaper than CPU simulations, and that makes everyone happy.
 
 See the [performance benchmarks](https://clima.github.io/OceananigansDocumentation/stable/appendix/benchmarks/)
-for more information.
+for more information about Oceananigans performance on CPUs and GPUs.
 
 ## Using GPUs
 
