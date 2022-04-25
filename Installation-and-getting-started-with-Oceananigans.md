@@ -11,7 +11,7 @@ julia> Pkg.add("Oceananigans")
 
 (For more information about installing packages in Julia, see the [`Pkg` documentation](https://docs.julialang.org/en/v1/stdlib/Pkg/).)
 
-For the rest of us --- users who are new to Julia, users with non-standard hardware, or users who are simply new to text editing Unicode characters --- this wiki page is for you.
+The rest of us --- users who are new to Julia, users with non-standard hardware, or users who are simply new to text editing Unicode characters --- have this wiki page to consult for more detailed information.
 
 ## Installing Julia
 
