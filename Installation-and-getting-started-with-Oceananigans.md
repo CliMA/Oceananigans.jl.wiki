@@ -55,6 +55,6 @@ true
 
 But we have to admit there are some downsides to Unicode, such as figuring out how to type Unicode characters on keys that have letters, but not otters, or finding fonts that don't display `⍰` for half the characters in what might've been a beautifully-written script.
 
-If you're totally new to programming, we recommend editing text with [VSCode](https://code.visualstudio.com/) and using the [VSCode extension for Julia](https://code.visualstudio.com/docs/languages/julia).
+If you're totally new to programming, we recommend editing text and Unicode with [VSCode](https://code.visualstudio.com/) and using the [VSCode extension for Julia](https://code.visualstudio.com/docs/languages/julia).
 
 If you're an experienced programmer and want to use familiar text editing tools to write Julia and Oceananigans scripts, you may need to do some research to adapt to the demands of reading and editing Unicode. For example, there's [unicode and Julia syntax support for `vim`](https://github.com/JuliaEditorSupport/julia-vim).
