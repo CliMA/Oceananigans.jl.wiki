@@ -1,4 +1,4 @@
-# GP-what?
+## GP-what?
 
 One of Oceananigans' greatest powers is its ability to run on graphical processing units (GPUs).
 It's not uncommon to obtain speed-ups between 100x and 400x on
