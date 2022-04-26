@@ -32,13 +32,13 @@ The REPL provides an interactive prompt with searchable history, tab-completion,
 Scripts --- which are text files with names that end in `.jl` by convention --- can be run from the REPL with
 
 ```julia
-julia> include("wow_cool_oceananigans.jl")
+julia> include("awesome_oceananigans.jl")
 ```
 
 or from a terminal by typing
 
 ```
-julia --project wow_cool_oceananigans.jl
+julia --project awesome_oceananigans.jl
 ```
 
 ## Editing and reading unicode text in `.jl` files
