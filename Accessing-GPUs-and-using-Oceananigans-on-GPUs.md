@@ -2,7 +2,7 @@
 
 One of Oceananigans' greatest powers is its ability to run on graphical processing units (GPUs).
 It's not uncommon to obtain speed-ups between 100x and 400x on
-a research-grade NVidia GPU such as a Titan V, V100, or A100 over a single CPU.
+a research-grade NVidia GPU such as a [Titan V](https://www.nvidia.com/en-us/titan/titan-v/) or [V100](https://www.nvidia.com/en-us/data-center/v100/) over a single CPU.
 These kind of speed-ups are most likely for "large-ish" problems with more than 1,000,000 grid
 points, or resolutions of roughly 128x128x64 and greater.
 We also often see greater speed-ups as the "complexity" of the model tendency calculations increases ---
