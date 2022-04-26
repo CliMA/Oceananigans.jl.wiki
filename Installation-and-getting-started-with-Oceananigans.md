@@ -25,6 +25,22 @@ Don't worry: building from source requires only a few extra steps in most cases 
 Using Oceananigans means writing Julia scripts, so all users of Oceananigans benefit from basic Julia programming knowledge.
 If you're new to programming in Julia, we recommend starting [here](https://julialang.org/learning/getting-started/), and then checking out [this list of tutorials](https://julialang.org/learning/tutorials/).
 
+## Using Oceananigans
+
+The [Julia REPL](https://docs.julialang.org/en/v1/stdlib/REPL/) is seaworthy for initial forays into Oceananigans code.
+The REPL provides an interactive prompt with searchable history, tab-completion, helpful keybindings, "shell mode" and "package manager mode", and more.
+Scripts --- which are text files with names that end in `.jl` by convention --- can be run from the REPL with
+
+```julia
+julia> include("my_oceananigans_script.jl")
+```
+
+or from a terminal by typing
+
+```
+julia --project my_oceananigans_script.jl
+```
+
 ## Editing and reading unicode text in `.jl` files
 
 The Oceananigans API makes heavy use of Unicode. Obviously, it's wonderful that [Julia supports Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/) and recognizes that
