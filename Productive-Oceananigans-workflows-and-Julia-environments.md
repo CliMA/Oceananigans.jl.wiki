@@ -1,5 +1,3 @@
-# Productive Oceananigans workflows and Julia environments
-
 This page describes some tips and practices that make Oceananigans-wielding computational scientists more productive.
 
 ## Using environments
