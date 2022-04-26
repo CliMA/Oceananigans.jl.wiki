@@ -8,8 +8,8 @@ points, or resolutions of roughly 128x128x64 and greater.
 We also often see greater speed-ups as the "complexity" of the model tendency calculations increases ---
 which occurs when using higher-order advection schemes, nonlinear equations of state, immersed boundaries,
 and many turbulence closures at the same time.
-For many pricing models on clusters or Google Cloud, this means that GPU simulations
-are much cheaper than CPU simulations, and that makes everyone happy.
+For many pricing models on clusters or Google Cloud, all this means that GPU simulations end up being
+_cheaper_ and consume _less energy_ than CPU simulations, and that makes everyone happy.
 
 See the [performance benchmarks](https://clima.github.io/OceananigansDocumentation/stable/appendix/benchmarks/)
 for more information about Oceananigans performance on CPUs and GPUs.
