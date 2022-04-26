@@ -6,4 +6,4 @@ This wiki is a work in progress, but will eventually host practical knowledge ab
 
 1. [Installation and getting started](https://github.com/CliMA/Oceananigans.jl/wiki/Installation-and-getting-started-with-Oceananigans)
 2. [Oceananigans on GPUs](https://github.com/CliMA/Oceananigans.jl/wiki/Oceananigans-on-GPUs)
-3. [Best practices when using Oceananigans](https://github.com/CliMA/Oceananigans.jl/wiki/Best-practices-when-using-Oceananigans)
+3. [Productive Oceananigans workflows and Julia environments](https://github.com/CliMA/Oceananigans.jl/wiki/Productive-Oceananigans-workflows-and-Julia-environments)
