@@ -63,4 +63,4 @@ or, equivalently, by starting `julia --project`, pressing `]` to enter package m
 
 But wait! Updating should be done with care, because Oceananigans syntax is always evolving and updating Oceananigans could break your scripts.
 If you're prepared to journey into the future then do not fear 🚀!
-Of course, if anything breaks and you don't know how to solve it, don't hesitate to get in touch.
+Of course, if anything breaks and you don't know how to fix it, don't hesitate to get in touch.
