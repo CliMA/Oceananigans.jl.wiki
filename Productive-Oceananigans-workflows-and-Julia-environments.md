@@ -2,7 +2,10 @@ This page describes some tips and practices that make Oceananigans-wielding comp
 
 ## Using environments
 
-[Environments](https://pkgdocs.julialang.org/v1/environments/) specify a list of software packages --- and all of _their_ dependencies! --- on which some piece of software or collection of scripts depends.
+[Julia environments](https://pkgdocs.julialang.org/v1/environments/) specify a list of software packages --- and all of _their_ dependencies! --- on which some piece of software or collection of scripts depends.
+Environments are the bedrock of shareable, reproducible --- sane! --- computational science projects that use the Julia programming language.
+What follows is the briefest of tutorials in Julia environments.
+Users who are new to Julia or don't know much about environments should also refer to [the documentation](https://pkgdocs.julialang.org/v1/environments/).
 
 For the Unix users out there, this code:
 
@@ -20,7 +23,7 @@ julia --project -e 'using Pkg; Pkg.add("Oceananigans")'
 When we type `Pkg.add("Oceananigans")` or alternatively `pkg> add Oceananigans` in the Julia REPL's "package manager mode",
 we install either the latest tagged version of Oceananigans, or the most recent version of Oceananigans that's _compatible with other packages already added to the environment_.
 For example, if your environment includes an ancient version of [`CUDA.jl`](https://github.com/JuliaGPU/CUDA.jl) that isn't supported by the latest Oceananigans, `pkg> add Oceananigans` will install an accordingly ancient version of Oceananigans.
-[It's very much worth becoming proficient with Julia's package manager --- `Pkg.add` can install packages from any git tag or version, branch, unregistered repository, or local paths.](https://pkgdocs.julialang.org/v1/managing-packages/).
+[It's very much worth becoming proficient with Julia's package manager --- `Pkg.add` can install packages from any git tag or version, branch, unregistered repository, or local path.](https://pkgdocs.julialang.org/v1/managing-packages/)
 
 ## Checking your Oceananigans version
 
