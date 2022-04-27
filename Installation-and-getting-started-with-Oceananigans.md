@@ -46,10 +46,10 @@ julia --project awesome_oceananigans.jl
 The Oceananigans API makes heavy use of [Unicode](https://home.unicode.org/). Obviously, it's wonderful that [Julia supports Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/) and recognizes that
 
 ```julia
-julia> 🦦, 🐱, ❤️  = 1, 2, 3
+julia> 🦦, 🐋, ❤️  = 1, 2, 3
 (1, 2, 3)
 
-julia> 🦦 + 🐱 == ❤️
+julia> 🦦 + 🐋 == ❤️
 true
 ```
 
