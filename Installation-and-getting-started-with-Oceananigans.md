@@ -20,6 +20,18 @@ Most users [install Julia by downloading a pre-built binary](https://julialang.o
 If a pre-built binary is not available for your system (for example, if you're on a [POWER9](https://en.wikipedia.org/wiki/POWER9) system), you may need to [build Julia from source](https://github.com/JuliaLang/julia#building-julia).
 Don't worry: building from source requires only a few extra steps in most cases (cloning the repository, finding the git tag you'd like to build, and typing `make`). [Julialang's github](https://github.com/JuliaLang/julia#building-julia) has the info you need.
 
+### Julia v1.7 + Apple M1 Chip
+
+If you use Julia v1.7 on an Apple machine with the new M1 chips then you may run into trouble. See [discussion](https://github.com/CliMA/Oceananigans.jl/discussions/2485). To overcome this you would need to pin `MPICH_jll`
+to version 4.0.1 before you install Oceananigans. To do so,
+
+```Julia
+julia> using Pkg; Pkg.add(name="MPICH_jll", version="4.0.1"); Pkg.build()
+
+julia> Pkg.add("Oceananigans")
+```
+
+
 ## Programming in Julia
 
 Using Oceananigans means writing Julia scripts, so all users of Oceananigans benefit from basic Julia programming knowledge.
