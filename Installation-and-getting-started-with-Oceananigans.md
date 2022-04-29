@@ -23,7 +23,7 @@ Don't worry: building from source requires only a few extra steps in most cases 
 ### Julia v1.7 + Apple M1 Chip
 
 If you use Julia v1.7 on an Apple machine with the new M1 chips then you may [run into trouble](https://github.com/CliMA/Oceananigans.jl/discussions/2485). To overcome this, pin `MPICH_jll`
-to version 4.0.1 *before* you install Oceananigans:
+to version 4.0.1 *before* installing Oceananigans:
 
 ```Julia
 julia> using Pkg; Pkg.add(name="MPICH_jll", version="4.0.1"); Pkg.build()
