@@ -7,5 +7,5 @@ For tutorials, code documentation, and explanations of numerical methods, see [t
 # Table of contents
 
 1. [Installation and getting started](https://github.com/CliMA/Oceananigans.jl/wiki/Installation-and-getting-started-with-Oceananigans)
-2. [Oceananigans on GPUs](https://github.com/CliMA/Oceananigans.jl/wiki/Oceananigans-on-GPUs)
+2. [Oceananigans on GPUs](https://github.com/CliMA/Oceananigans.jl/wiki/Accessing-GPUs-and-using-Oceananigans-on-GPUs)
 3. [Productive Oceananigans workflows and Julia environments](https://github.com/CliMA/Oceananigans.jl/wiki/Productive-Oceananigans-workflows-and-Julia-environments)
